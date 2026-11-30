@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::VoiceContainer
   _voiceEntries:
   - Word: "\u30E4\u30B5\u30A4"
-    Clip: {fileID: 8300000, guid: a879658b65a19a44e86c1868ed430cc3, type: 3}
+    Clip: {fileID: 8300000, guid: 6d6aed0fcbb816e4ca8f9e71089956e4, type: 3}
   - Word: "\u30CB\u30F3\u30CB\u30AF"
-    Clip: {fileID: 8300000, guid: a5d607dec2e6c004c9f907e41dee2c43, type: 3}
+    Clip: {fileID: 8300000, guid: 2fcd908a24248bc429946f83eb0d05d6, type: 3}
   - Word: "\u30A2\u30D6\u30E9"
-    Clip: {fileID: 8300000, guid: 8aab3db53ff97c343825f9ff5a663f69, type: 3}
+    Clip: {fileID: 8300000, guid: 9ad3b02272ad97e43be4f90ea45afb78, type: 3}
   - Word: "\u30DE\u30B7"
-    Clip: {fileID: 8300000, guid: 31990e7b8981d2849bc2f53829431ad6, type: 3}
+    Clip: {fileID: 8300000, guid: 8a1135640ecbd0647ade002c4c0a798b, type: 3}

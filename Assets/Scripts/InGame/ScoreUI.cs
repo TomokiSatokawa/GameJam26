@@ -45,7 +45,7 @@ public class ScoreUI : MonoBehaviour
         if (resultPanel != null) resultPanel.SetActive(true);
 
         // リザルトの各数値を反映
-        if (resultTotalScoreText != null) resultTotalScoreText.text = KanjiNumeral.ToKanji(ScoreManager.TotalScore) + "点";
+        if (resultTotalScoreText != null) resultTotalScoreText.text = KanjiNumeral.ToKanji(ScoreManager.TotalScore);
         if (customerScoreText != null) customerScoreText.text = KanjiNumeral.ToKanji(ScoreManager.CustomerCount) + "人";
         yasaiScore.SetData(ScoreManager.YasaiScore);
         ninnikuScore.SetData(ScoreManager.NinnikuScore);

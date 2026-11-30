@@ -8,7 +8,17 @@ public static class ScoreManager
     public static int AburaScore { get; private set; }
     public static int CustomerCount { get; private set; }
 
-    public static int TotalScore => (NinnikuScore + YasaiScore + AburaScore) * 100 + (CustomerCount * 500);
+    public static int TotalScore => GetCalorie();
+
+    private static int GetCalorie()
+    {
+        int result = 0;
+        result += CustomerCount * 1600;
+        result += YasaiScore * 30;
+        result += AburaScore * 110;
+        result += NinnikuScore * 25;
+        return result;
+    }
 
     /// <summary>
     /// スコアをリセットする

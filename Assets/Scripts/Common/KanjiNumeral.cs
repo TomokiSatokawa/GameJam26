@@ -8,8 +8,8 @@ namespace Common.Utility
     public static class KanjiNumeral
     {
         private const string Minus = "マイナス";
-        private const string Zero = "零";
-        private const string PositionalZero = "〇";
+        private const string Zero = "0";
+        private const string PositionalZero = "0";
 
         private static readonly string[] Digits = { "", "一", "二", "三", "四", "五", "六", "七", "八", "九" };
         private static readonly string[] SmallUnits = { "", "十", "百", "千" };

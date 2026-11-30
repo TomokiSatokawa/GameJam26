@@ -80,13 +80,13 @@ MonoBehaviour:
         _type:
           _definition: {fileID: 11400000, guid: 70299e2bebd956c4ea43a57670ed4f92, type: 2}
           _guid: 4862002b5fbe4750b6bfb716aca20d00
-        _volume: 0.85
+        _volume: 0.498
         _clipEntry:
         - _clip: {fileID: 8300000, guid: e179ee979b8fb1c45b554e5e9a6d6c47, type: 3}
           _volume: 0.65
           _weight: 1
         - _clip: {fileID: 8300000, guid: 0b043f18e3d91f144af52336bae4d24a, type: 3}
-          _volume: 0.65
+          _volume: 0.491
           _weight: 1
         - _clip: {fileID: 8300000, guid: 1328be0ef7db76d4791dc2910761cf9e, type: 3}
           _volume: 0.65
